@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="WhatsApp-бот продаж для магазинов: отвечает клиентам за 3–5 секунд, 24/7, принимает заказы. Запуск бесплатно, 2 недели бесплатно, далее 30 000 ₸/мес.">
+<meta property="og:title" content="WhatsApp-бот продаж для магазина — Zerde Lab">
+<meta property="og:description" content="Отвечает клиентам 24/7 и принимает заказы. Запуск 0 ₸, 2 недели бесплатно.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b100d">
+<title>WhatsApp-бот продаж — условия</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b100d;--bg2:#111a14;--card:#141f18;--line:#1f2e24;--ink:#eef5f0;--mute:#9db3a5;--g:#2BD96B;--g2:#1a8f47}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--g);-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+p,li{text-wrap:pretty}
+.skip{position:absolute;left:12px;top:-60px;z-index:10;background:var(--g);color:#05210f;padding:10px 16px;border-radius:10px;font-weight:800;text-decoration:none}
+.skip:focus{top:12px}
+.num,.row b,.sum,.facts b{font-variant-numeric:tabular-nums}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+h1,h2,h3{margin:0;line-height:1.05;text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(34px,5.4vw,58px);font-weight:900}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:900;margin-bottom:28px}
+h3{font-size:19px;font-weight:800;margin-bottom:6px}
+p{margin:0 0 12px}
+.mute{color:var(--mute)}
+.g{color:var(--g)}
+nav{position:sticky;top:0;z-index:5;background:rgba(11,16,13,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{font-weight:900;font-size:18px;color:var(--ink);text-decoration:none;margin-right:auto}
+.logo b{color:var(--g)}
+nav .links{display:flex;gap:18px;overflow-x:auto}
+nav .links a{color:var(--mute);text-decoration:none;font-size:15px;white-space:nowrap;flex:none;min-height:44px;display:inline-flex;align-items:center}
+nav .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:14px;background:var(--g);color:#05210f;font-weight:800;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn,.pill{transition:background-color .15s,transform .15s,border-color .15s}
+.btn:hover,.pill:hover{background:#4be585}
+.btn.ghost:hover{background:rgba(255,255,255,.05);border-color:#3a5545}
+.btn:active,.pill:active{transform:scale(.98)}
+.hero{position:relative;background:radial-gradient(60% 70% at 78% 40%,rgba(43,217,107,.22),transparent 70%),radial-gradient(40% 50% at 10% 100%,rgba(43,217,107,.08),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}
+.lead{font-size:19px;color:var(--mute);max-width:34em;margin:20px 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px}
+.facts div{font-size:14px;color:var(--mute)}
+.facts b{display:block;font-size:26px;color:var(--ink);font-weight:900;white-space:nowrap}
+.phone{position:relative;transform-style:preserve-3d;animation:float3d 6s ease-in-out infinite;background:#050806;border-radius:42px;padding:12px;border:1px solid #26382c;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 90px rgba(43,217,107,.25)}
+.screen{position:relative;border-radius:32px;overflow:hidden;background:#0d1511;transform:translateZ(1px)}
+.screen::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.09) 47%,transparent 58%);background-size:260% 100%;animation:glare 6s ease-in-out infinite}
+.layer{position:absolute;inset:0;border-radius:42px;background:linear-gradient(90deg,#0c1610,#20352a 50%,#0c1610);pointer-events:none}
+.layer.back{background:linear-gradient(160deg,#16261c,#07100b);box-shadow:0 0 60px rgba(43,217,107,.25)}
+.key{position:absolute;right:-3px;width:5px;border-radius:3px;background:linear-gradient(#2a4234,#13211a);transform:translateZ(-7px)}
+.tilt{width:min(330px,100%);margin:0 auto;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.bar{display:flex;align-items:center;gap:10px;padding:14px 16px;background:#13201a;border-bottom:1px solid var(--line)}
+.ava{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--g),var(--g2));display:grid;place-items:center;font-weight:900;color:#05210f;flex:none}
+.bar small{display:block;color:var(--g);font-size:12px}
+.bar strong{font-size:15px}
+.bar .time{margin-left:auto;font-size:13px;color:var(--mute)}
+.chat{padding:14px 12px 18px;display:flex;flex-direction:column;gap:8px;min-height:400px}
+.msg{max-width:84%;padding:8px 11px 6px;border-radius:14px;font-size:14px;line-height:1.4;opacity:0;transform:translateY(6px);animation:in .4s forwards}
+.msg i{display:block;text-align:right;font-style:normal;font-size:11px;color:var(--mute);margin-top:2px}
+.u{align-self:flex-end;background:#1d5a36;border-bottom-right-radius:4px}
+.b{align-self:flex-start;background:#1b2620;border-bottom-left-radius:4px}
+.ok{align-self:center;font-size:12px;background:rgba(43,217,107,.14);color:var(--g);padding:6px 12px;border-radius:99px}
+@keyframes in{to{opacity:1;transform:none}}
+.float{position:relative;isolation:isolate;perspective:1100px}
+.float::after{content:"";position:absolute;left:50%;bottom:-38px;width:62%;height:26px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(43,217,107,.35),rgba(0,0,0,.55) 45%,transparent);filter:blur(6px);animation:shadow 6s ease-in-out infinite;z-index:-1}
+@keyframes float3d{0%,100%{transform:translateY(0) rotateY(-24deg) rotateX(9deg) rotateZ(-2deg)}50%{transform:translateY(-18px) rotateY(-12deg) rotateX(4deg) rotateZ(1deg)}}
+@keyframes glare{0%,100%{background-position:85% 0}50%{background-position:15% 0}}
+@keyframes shadow{0%,100%{opacity:.9;transform:translateX(-50%) scale(1)}50%{opacity:.5;transform:translateX(-50%) scale(.8)}}
+@media(prefers-reduced-motion:reduce){.float::after,.screen::after{animation:none}.phone{animation:none;transform:rotateY(-18deg) rotateX(6deg)}.tilt{transition:none}.msg{animation:none;opacity:1;transform:none}html{scroll-behavior:auto}.btn,.pill{transition:none}}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 18px;position:relative}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:rgba(43,217,107,.15);color:var(--g);font-weight:900;margin-bottom:14px}
+.step p{font-size:15px;color:var(--mute);margin:0}
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card p{color:var(--mute);font-size:15px;margin:0}
+.ico{width:28px;height:28px;margin-bottom:12px;color:var(--g)}
+.price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.plan{border-radius:22px;padding:30px;border:1px solid var(--line);background:var(--card)}
+.plan.main{background:linear-gradient(160deg,#143c25,#0f1d15 60%);border-color:#2a6b45;box-shadow:0 0 60px rgba(43,217,107,.15)}
+.sum{font-size:clamp(40px,6vw,56px);font-weight:900;line-height:1;white-space:nowrap;margin:10px 0 4px}
+.sum span{font-size:20px;color:var(--mute);font-weight:600}
+.plan ul{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.plan li{padding-left:28px;position:relative;font-size:15px}
+.plan li::before{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;border-radius:50%;background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%2305210f' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") center/16px}
+.terms{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.terms ol{margin:8px 0 0;padding-left:20px;color:var(--mute);font-size:15px}
+.terms li{margin-bottom:6px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 20px;margin-bottom:10px}
+summary::-webkit-details-marker{display:none}
+summary{cursor:pointer;font-weight:700;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--g);font-size:22px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{color:var(--mute);font-size:15px;padding-bottom:16px;margin:0}
+.final{text-align:center;background:radial-gradient(50% 80% at 50% 100%,rgba(43,217,107,.25),transparent 70%)}
+.pill{display:inline-block;background:var(--g);color:#05210f;font-weight:900;font-size:clamp(20px,3vw,28px);padding:18px 30px;border-radius:18px;margin:24px 0 14px;text-decoration:none}
+footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
+.res{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.num{font-size:clamp(34px,4.4vw,48px);font-weight:900;line-height:1;margin-bottom:8px;white-space:nowrap}
+.rows{display:grid;margin-top:10px}
+.row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.row span{color:var(--mute)}.row b{white-space:nowrap}
+.row.tot{border-bottom:0;font-size:17px}
+@media(max-width:980px){.res{grid-template-columns:repeat(2,minmax(0,1fr))}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hero .wrap,.price,.terms{grid-template-columns:minmax(0,1fr)}nav .links{display:none}}
+@media(max-width:520px){.flow,.grid,.res{grid-template-columns:minmax(0,1fr)}.facts{gap:20px}.lead{font-size:17px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<nav aria-label="Разделы сайта"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Zerde Lab — наверх">Zerde <b>Lab</b></a>
+  <div class="links">
+    <a href="#how">Как работает</a>
+    <a href="#results">Результаты</a>
+    <a href="#included">Что входит</a>
+    <a href="#price">Цена</a>
+    <a href="#terms">Условия</a>
+    <a href="#faq">Вопросы</a>
+  </div>
+  <a class="btn" href="https://instagram.com/zerde_lab_05" target="_blank" rel="noopener">Написать в Instagram</a>
+</div></nav>
+<main id="main" tabindex="-1">
+
+<header class="band hero" id="top"><div class="wrap">
+  <div>
+    <h1>WhatsApp-бот, который <span class="g">продаёт за&nbsp;вас</span> — даже в&nbsp;3&nbsp;ночи</h1>
+    <p class="lead">Бот сам отвечает клиентам вашего магазина, показывает товары и цены, принимает заказ и отправляет его вам готовым. Менеджер больше не нужен на каждое сообщение.</p>
+    <div class="cta">
+      <a class="btn" href="#price">Смотреть условия</a>
+      <a class="btn ghost" href="#how">Как это работает</a>
+    </div>
+    <div class="facts">
+      <div><b>24/7</b>отвечает без выходных</div>
+      <div><b>3–5 сек</b>до ответа клиенту</div>
+      <div><b>2 недели</b>бесплатно, запуск 0 ₸</div>
+    </div>
+  </div>
+  <div class="float" id="float"><div class="tilt" id="tilt"><div class="phone" id="phone" role="img" aria-label="Пример: в 03:12 клиент спрашивает про букет из 25 белых роз с доставкой, бот называет цену 28 000 ₸, уточняет время и отправляет заказ владельцу">
+    <div class="screen">
+      <div class="bar"><div class="ava">Ц</div><div><strong>Цветочный магазин</strong><small>бот · онлайн</small></div><span class="time">03:12</span></div>
+      <div class="chat" id="chat"></div>
+    </div>
+  </div></div></div>
+</div></header>
+
+<section class="band" id="how"><div class="wrap">
+  <h2>Как это работает</h2>
+  <div class="flow">
+    <div class="step"><h3>Клиент пишет</h3><p>На ваш основной номер — из 2ГИС, Instagram или визитки.</p></div>
+    <div class="step"><h3>Автоответ</h3><p>Основной номер сразу отвечает и даёт ссылку на номер бота.</p></div>
+    <div class="step"><h3>Бот консультирует</h3><p>Отвечает на вопросы, показывает ассортимент, цены и доставку.</p></div>
+    <div class="step"><h3>Оформляет заказ</h3><p>Собирает товар, адрес, время и контакты — за 8–9 сообщений.</p></div>
+    <div class="step"><h3>Заказ у вас</h3><p>Готовая заявка приходит владельцу. Остаётся собрать и доставить.</p></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="results"><div class="wrap">
+  <h2>Результаты: цветочный магазин Kompliment</h2>
+  <p class="mute" style="max-width:44em;margin:-12px 0 28px">Первые 30 дней работы бота. Цифры из отчёта по магазину.</p>
+  <div class="res">
+    <div class="card"><div class="num">3 000</div><p>сообщений бот обработал сам</p></div>
+    <div class="card"><div class="num">500</div><p>заявок получено</p></div>
+    <div class="card"><div class="num g">100</div><p>заявок сохранено, которые иначе потерялись бы</p></div>
+    <div class="card"><div class="num">~90 ч</div><p>времени менеджера освободилось за месяц (≈3 часа в день)</p></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>Сколько это стоит магазину</h3>
+    <div class="rows">
+      <div class="row"><span>Одно обработанное сообщение</span><b>10 ₸</b></div>
+      <div class="row"><span>Одна полученная заявка</span><b>60 ₸</b></div>
+      <div class="row"><span>Одна сохранённая заявка</span><b>300 ₸</b></div>
+      <div class="row"><span>Время менеджера в деньгах (90&nbsp;ч при зарплате 250&nbsp;000&nbsp;₸)</span><b>≈127 800 ₸</b></div>
+      <div class="row tot"><span>Стоимость бота в месяц</span><b class="g">30 000 ₸</b></div>
+    </div>
+    <p style="margin-top:14px;font-size:13px">Экономия времени — расчётная оценка. Потенциал 100 сохранённых заявок при среднем чеке 25&nbsp;000&nbsp;₸ — до 2,5&nbsp;млн&nbsp;₸, но сколько из них оплачено, магазин пока не считал.</p>
+  </div>
+</div></section>
+
+<section class="band" id="included"><div class="wrap">
+  <h2>Что входит</h2>
+  <div class="grid">
+    <div class="card"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-4-7.5L21 3v5h-5"/></svg><h3>Ответы 24/7</h3><p>Бот работает ночью, в выходные и праздники — заявки не теряются.</p></div>
+    <div class="card"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg><h3>Знает ваш магазин</h3><p>Обучаем бота на вашем каталоге, ценах, доставке и частых вопросах.</p></div>
+    <div class="card"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2h12v20l-6-4-6 4z"/></svg><h3>Заказы владельцу</h3><p>Каждый оформленный заказ приходит вам в WhatsApp со всеми деталями.</p></div>
+    <div class="card"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 11l18-8-8 18-2-8z"/></svg><h3>Рассылки</h3><p>Напоминания и акции по базе клиентов — к праздникам и сезонам.</p></div>
+    <div class="card"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/></svg><h3>База клиентов</h3><p>Номера и заказы хранятся отдельно от WhatsApp — ничего не пропадёт.</p></div>
+    <div class="card"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-2.5z"/></svg><h3>Поддержка</h3><p>Меняем цены, товары и ответы бота по вашей просьбе, следим за работой.</p></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="price"><div class="wrap">
+  <h2>Цена</h2>
+  <div class="price">
+    <div class="plan">
+      <div class="mute">Запуск и первые 2 недели</div>
+      <div class="sum">0 ₸</div>
+      <div class="mute">платите только если понравится</div>
+      <ul>
+        <li>Номер WhatsApp для бота</li>
+        <li>Настройка автоответа на основном номере</li>
+        <li>Обучение бота на вашем каталоге и ценах</li>
+        <li>2 недели работы бесплатно</li>
+      </ul>
+    </div>
+    <div class="plan main">
+      <div class="g">После 2 недель</div>
+      <div class="sum">30 000 ₸ <span>/ мес</span></div>
+      <div class="mute">работа бота и поддержка</div>
+      <ul>
+        <li>Бот отвечает и принимает заказы 24/7</li>
+        <li>Рассылки по базе клиентов</li>
+        <li>Сервер, ИИ и связь — уже включены</li>
+        <li>Правки товаров, цен и ответов</li>
+        <li>Замена номера при блокировке</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="terms"><div class="wrap">
+  <h2>Условия работы</h2>
+  <div class="terms">
+    <div class="card"><h3>Что нужно от вас</h3>
+      <ol>
+        <li>Список товаров с ценами и фото (или ссылка на Instagram).</li>
+        <li>Условия доставки, самовывоза и оплаты.</li>
+        <li>Ответы на частые вопросы клиентов.</li>
+        <li>Номер, куда присылать готовые заказы.</li>
+      </ol>
+    </div>
+    <div class="card"><h3>Как проходит запуск</h3>
+      <ol>
+        <li>Встреча в магазине: смотрим, как вы сейчас продаёте.</li>
+        <li>Настраиваем бота и проверяем на тестовых заказах.</li>
+        <li>Включаем автоответ — бот начинает работать.</li>
+        <li>2 недели пользуетесь бесплатно и смотрите на результат.</li>
+      </ol>
+    </div>
+    <div class="card"><h3>Оплата</h3>
+      <ol>
+        <li>Запуск — бесплатно.</li>
+        <li>Первые 2 недели — бесплатно.</li>
+        <li>Дальше — 30&nbsp;000&nbsp;₸ в&nbsp;месяц, только если решите продолжить.</li>
+        <li>Оплата переводом.</li>
+      </ol>
+    </div>
+    <div class="card"><h3>Номер и данные</h3>
+      <ol>
+        <li>Номер для бота предоставляем мы — ваш основной номер не трогаем.</li>
+        <li>Если WhatsApp заблокирует номер, быстро переносим бота на новый.</li>
+        <li>База клиентов хранится отдельно и остаётся у вас.</li>
+      </ol>
+    </div>
+  </div>
+</div></section>
+
+<section class="band alt" id="faq"><div class="wrap" style="max-width:820px">
+  <h2>Частые вопросы</h2>
+  <details><summary>Клиенты поймут, что это бот?</summary><p>Бот общается вежливо и по делу, как хороший продавец. Если клиент просит живого человека — бот передаёт диалог вам.</p></details>
+  <details><summary>Почему нужен второй номер?</summary><p>Так ваш основной номер остаётся в безопасности, а бот работает на отдельном. Клиента туда переводит автоответ — это занимает секунды.</p></details>
+  <details><summary>Что если бот ответит неправильно?</summary><p>Бот отвечает только по данным вашего магазина. Если что-то нужно поправить — пишете нам, меняем в тот же день.</p></details>
+  <details><summary>Подойдёт моему магазину?</summary><p>Лучше всего — магазинам, куда много пишут в WhatsApp: цветы, подарки, одежда, косметика. Бот уже работает в цветочном магазине Kompliment.</p></details>
+  <details><summary>А если не подойдёт?</summary><p>Первые 2 недели бот работает бесплатно. Не понравится — просто не продолжаете, ничего не платите.</p></details>
+</div></section>
+
+<section class="band final"><div class="wrap">
+  <h2 style="margin-bottom:8px">Хотите такого бота в свой магазин?</h2>
+  <p class="mute">Покажем, как он будет отвечать вашим клиентам.</p>
+  <a class="pill" href="https://instagram.com/zerde_lab_05" target="_blank" rel="noopener">Напиши «БОТ» в директ</a>
+  <p class="mute">Instagram: @zerde_lab_05</p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap"><span>© 2026 Zerde Lab · Алматы</span><span>WhatsApp-боты продаж для магазинов</span></div></footer>
+
+<script>
+{
+  var msgs=[
+    ["u","Здравствуйте, есть букет из белых роз на завтра?","03:12"],
+    ["b","Здравствуйте! Да 🌹 Есть 15, 25 и 51 роза — от 18 000 ₸. Какой размер нужен?","03:12"],
+    ["u","25, с доставкой на Абая","03:13"],
+    ["b","Отлично! 25 белых роз — 28 000 ₸, доставка по городу 1 500 ₸. К какому времени привезти?","03:13"],
+    ["u","К 10 утра","03:13"],
+    ["ok","✓ Заказ отправлен владельцу"]
+  ];
+  var phone=document.getElementById('phone');
+  var depth=14, html='';
+  for(var i=1;i<=depth;i++)html+='<div class="layer'+(i===depth?' back':'')+'" style="transform:translateZ('+(-i)+'px)"></div>';
+  html+='<div class="key" style="top:110px;height:58px"></div><div class="key" style="top:180px;height:36px"></div>';
+  phone.insertAdjacentHTML('afterbegin',html);
+  var tilt=document.getElementById('tilt');
+  var hero=document.querySelector('.hero');
+  var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!calm&&matchMedia('(hover:hover)').matches){
+    hero.addEventListener('pointermove',function(e){
+      var r=tilt.getBoundingClientRect();
+      var dx=(e.clientX-(r.left+r.width/2))/innerWidth;
+      var dy=(e.clientY-(r.top+r.height/2))/innerHeight;
+      tilt.style.setProperty('--ry',(dx*36).toFixed(2)+'deg');
+      tilt.style.setProperty('--rx',(-dy*22).toFixed(2)+'deg');
+    });
+    hero.addEventListener('pointerleave',function(){tilt.style.setProperty('--ry','0deg');tilt.style.setProperty('--rx','0deg')});
+  }
+  document.getElementById('chat').innerHTML=msgs.map(function(m,i){
+    var d='animation-delay:'+(i*.7)+'s';
+    return m[0]==='ok'
+      ?'<div class="msg ok" style="'+d+'">'+m[1]+'</div>'
+      :'<div class="msg '+m[0]+'" style="'+d+'">'+m[1]+'<i>'+m[2]+'</i></div>';
+  }).join('');
+}
+</script>
+</body>
+</html>
